@@ -35,6 +35,14 @@
                     <h5 class="blue">Browser-Based Text Encryption and Decryption</h5>
                 </div>
             </div>
+            <nav class="top-menu mt-3" aria-label="Site menu">
+                <a href="#tool"><i class="fas fa-lock"></i> Cipher Tool</a>
+                <a href="#stego"><i class="fas fa-image"></i> Steganography</a>
+                <a href="#faq"><i class="fas fa-circle-question"></i> FAQ</a>
+                <button type="button" class="quest-new" data-bs-toggle="modal" data-bs-target="#questModal">
+                    <span class="quest-badge">NEW</span> Quasora Labs Quest
+                </button>
+            </nav>
         </div>
     </div>
     <div class="container-fluid proj-body">
@@ -76,7 +84,7 @@
                 </div>
             </div>
             <hr>
-            <div class="row pt-4 pad">
+            <div class="row pt-4 pad" id="tool">
                 <div class="col">
                     <div class="padTitleDown">
                         <h2 class="diffHeader textAreaTitle"><label for="message">Type Plaintext or Ciphertext:</label></h2>
@@ -105,7 +113,17 @@
                 </div>
             </div>
             <hr>
-            <div class="row justify-cont xsm-pad">
+            <section class="row justify-cont pt-3" id="stego" aria-labelledby="stego-title">
+                <div class="col">
+                    <h2 class="diffHeader" id="stego-title">Steganography: Hiding a Message in Plain Sight</h2>
+                    <p>Encryption makes a message unreadable; steganography hides that a message exists at all. A few bits of an image's pixels are changed to carry text, so the picture looks the same to the eye. It was part of the wider Cipher BSK research plan: encrypt the text first, then hide it in an image.</p>
+                    <p>To hide or reveal text in a picture with a password, try this free open-source browser tool by stylesuxx (not part of Cipher BSK; nothing is uploaded):</p>
+                    <p><a class="btn" href="https://stylesuxx.github.io/steganography/" target="_blank" rel="noopener"><i class="fas fa-image"></i> Open the Image Steganography Tool <i class="fas fa-arrow-up-right-from-square small"></i></a></p>
+                    <p class="text-muted small">Hidden data only survives in the original file. Screenshots, resizing, or sending a picture through chat apps and social media usually destroy it.</p>
+                </div>
+            </section>
+            <hr>
+            <div class="row justify-cont xsm-pad" id="faq">
                 <div class="col">
                     <h2 class="diffHeader xsm-pad sm-pad-top">FAQ</h2>
                     <h4 class="diffHeader">Is it safe?</h4>
@@ -132,6 +150,30 @@
             <a href="https://github.com/Sazzad-Saju" class="icon fs-3 blue me-3"><i class="fab fa-github"></i></a>
             <a href="https://www.linkedin.com/in/sazzad-saju-a63901183/" class="icon fs-3 blue me-3"><i class="fab fa-linkedin"></i></a>
             <a href="sazzadsaju17@gmail.com" class="icon fs-3 blue" onclick="return false;"><i class="fas fa-envelope fs-3 "></i></a>
+        </div>
+    </div>
+    <div class="modal fade" id="questModal" tabindex="-1" aria-labelledby="questTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content quest-modal">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-4 diffHeader" id="questTitle"><span class="quest-badge">NEW</span> Quasora Labs Quest</h2>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="lead mb-2">Found the final answer? It is a single word.</p>
+                    <p>Send it by email and, if you got it right, you win a <strong>real cash prize</strong>, paid to your bKash.</p>
+                    <h3 class="fs-6 fw-bold mt-3">Email <a href="mailto:info@quasoralabs.com.bd">info@quasoralabs.com.bd</a> with:</h3>
+                    <ol class="mb-3">
+                        <li>The answer (one word)</li>
+                        <li>Your full name</li>
+                        <li>Phone number</li>
+                        <li>Address</li>
+                        <li>bKash number (to receive the prize)</li>
+                    </ol>
+                    <a class="btn w-100" href="mailto:info@quasoralabs.com.bd?subject=Quasora%20Labs%20Quest%20Answer&body=Answer%3A%20%0AName%3A%20%0APhone%3A%20%0AAddress%3A%20%0AbKash%20number%3A%20"><i class="fas fa-envelope"></i> Write the email</a>
+                    <p class="small mt-3 mb-0">Haven't started? Find the Quest in the <a href="https://quasoralabs.com/" target="_blank" rel="noopener">Quasora Labs</a> 3D office. Your details are used only to contact you and pay the prize.</p>
+                </div>
+            </div>
         </div>
     </div>
     <script src="js/keyGen.js"></script>

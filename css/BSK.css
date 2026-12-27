@@ -124,3 +124,71 @@ a:hover {
 .padTitleDown {
     padding-bottom: 20px;
 }
+/* Menu under the title, and the Quest button */
+.top-menu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 1.4rem;
+}
+
+.top-menu a {
+    color: #cfe3f2;
+}
+
+.top-menu a:hover {
+    color: white;
+}
+
+.quest-new {
+    margin-left: auto;
+    background: linear-gradient(90deg, #4A0DA8, #7c3aed);
+    color: white;
+    border: 1px solid #b794f6;
+    border-radius: 999px;
+    padding: 0.35rem 1rem 0.35rem 0.45rem;
+    font-weight: 600;
+    box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.6);
+    animation: questPulse 2.4s infinite;
+}
+
+.quest-new:hover {
+    filter: brightness(1.15);
+}
+
+.quest-badge {
+    display: inline-block;
+    background: #ff6b2c;
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    border-radius: 999px;
+    padding: 0.15rem 0.5rem;
+    margin-right: 0.35rem;
+    vertical-align: middle;
+}
+
+@keyframes questPulse {
+    0% { box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.6); }
+    70% { box-shadow: 0 0 0 12px rgba(124, 58, 237, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(124, 58, 237, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .quest-new { animation: none; }
+}
+
+.quest-modal {
+    background: #15131C;
+    color: #ECE8F5;
+    border: 1px solid #4A0DA8;
+}
+
+.quest-modal a:not(.btn) {
+    color: #b794f6;
+}
+
+@media (max-width: 576px) {
+    .quest-new { margin-left: 0; }
+}
